@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jai Gayu University — College Enrollment &amp; Admissions Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Utility Banner -->
+  <div class="utility-bar">
+    <div class="container utility-bar__inner">
+      <span>Now Accepting Enrollment Applications for <strong>Spring 2027</strong> &amp; <strong>Fall 2027</strong></span>
+      <div class="utility-bar__right">
+        <span id="storageModeBadge" class="mode-pill" title="Shows where enrollment records are currently stored">
+          <span class="mode-dot"></span>
+          <span id="storageModeText">Initializing storage...</span>
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#overview" class="brand" data-nav="overview">
+        <span class="brand-crest" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="36" height="36" fill="none">
+            <path d="M20 3L35 9V20C35 28.8 28.6 35.1 20 38C11.4 35.1 5 28.8 5 20V9L20 3Z" fill="#163A32" stroke="#C59B43" stroke-width="2"/>
+            <path d="M20 11L27 27H23.7L22.2 23.4H17.8L16.3 27H13L20 11ZM20 16.4L18.7 20.6H21.3L20 16.4Z" fill="#FAF8F4"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Alderbrook University</strong>
+          <small>Office of Admissions &amp; Enrollment</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <button type="button" class="nav-link is-active" data-view="overview">Overview</button>
+        <button type="button" class="nav-link" data-view="programs">Programs</button>
+        <button type="button" class="nav-link" data-view="apply">Apply Now</button>
+        <button type="button" class="nav-link" data-view="status">Check Status</button>
+        <button type="button" class="nav-link nav-link--office" data-view="reviewer">Admissions Office</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <!-- ==================== VIEW 1: OVERVIEW ==================== -->
+    <section id="view-overview" class="view is-active">
+      <div class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow">Est. 1924 · Accredited Baccalaureate &amp; Graduate Institution</span>
+            <h1>Begin Your Academic Journey at Alderbrook</h1>
+            <p class="hero-lead">
+              Submit your complete enrollment application online, upload academic records, explore merit scholarships,
+              and track your admissions decision in real time—all in one unified portal.
+            </p>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-primary btn-lg" data-goto="apply">Start Enrollment Application</button>
+              <button type="button" class="btn btn-secondary btn-lg" data-goto="programs">Explore 8 Degree Programs</button>
+              <button type="button" class="btn btn-ghost btn-lg" data-goto="status">Track Existing Application</button>
+            </div>
+            <div class="hero-metrics">
+              <div class="metric-item">
+                <strong>11:1</strong>
+                <span>Student-Faculty Ratio</span>
+              </div>
+              <div class="metric-item">
+                <strong>94.2%</strong>
+                <span>Graduate Placement</span>
+              </div>
+              <div class="metric-item">
+                <strong>$28M</strong>
+                <span>Annual Aid &amp; Grants</span>
+              </div>
+              <div class="metric-item">
+                <strong>15 min</strong>
+                <span>Avg. Application Time</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="hero-card" aria-label="Upcoming Admissions Deadlines">
+            <div class="hero-card__header">
+              <span class="badge badge-gold">2027 Admissions Cycle</span>
+              <h2>Key Enrollment Dates</h2>
+            </div>
+            <ul class="deadline-list">
+              <li>
+                <div>
+                  <strong>Spring 2027 Priority</strong>
+                  <span>Decisions released within 10 days</span>
+                </div>
+                <span class="deadline-date">Dec 20, 2026</span>
+              </li>
+              <li>
+                <div>
+                  <strong>Fall 2027 Early Action</strong>
+                  <span>Merit scholarship priority review</span>
+                </div>
+                <span class="deadline-date">Jan 15, 2027</span>
+              </li>
+              <li>
+                <div>
+                  <strong>Fall 2027 Regular Decision</strong>
+                  <span>Undergraduate &amp; graduate intake</span>
+                </div>
+                <span class="deadline-date">Mar 31, 2027</span>
+              </li>
+              <li>
+                <div>
+                  <strong>Enrollment Seat Deposit</strong>
+                  <span>Confirm campus housing &amp; courses</span>
+                </div>
+                <span class="deadline-date">May 01, 2027</span>
+              </li>
+            </ul>
+            <div class="hero-card__footer">
+              <p>Need to verify a submitted application?</p>
+              <button type="button" class="text-link" data-goto="status">Open Application Status Tracker &rarr;</button>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <section class="section container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">How Enrollment Works</span>
+            <h2>Four Clear Steps to Your Seat</h2>
+          </div>
+        </div>
+        <div class="steps-showcase">
+          <article class="info-card">
+            <span class="step-num">01</span>
+            <h3>Choose Your Program</h3>
+            <p>Browse accredited undergraduate and graduate degrees across engineering, sciences, business, and design.</p>
+          </article>
+          <article class="info-card">
+            <span class="step-num">02</span>
+            <h3>Complete the Application</h3>
+            <p>Provide your contact details, academic history, test scores, and statement of purpose. Drafts auto-save locally.</p>
+          </article>
+          <article class="info-card">
+            <span class="step-num">03</span>
+            <h3>Receive Reference ID</h3>
+            <p>Get an instant confirmation receipt (`AU-2027-XXXX`) to print, download, or use in the Status Tracker.</p>
+          </article>
+          <article class="info-card">
+            <span class="step-num">04</span>
+            <h3>Confirm Enrollment</h3>
+            <p>Once admitted by our Admissions Office, confirm your enrollment seat directly from your status dashboard.</p>
+          </article>
+        </div>
+      </section>
+    </section>
+
+    <!-- ==================== VIEW 2: PROGRAMS ==================== -->
+    <section id="view-programs" class="view">
+      <div class="container section">
+        <div class="section-header section-header--split">
+          <div>
+            <span class="eyebrow">Academic Catalog</span>
+            <h2>Degree Programs Accepting Enrollment</h2>
+            <p class="section-sub">Select any program below to pre-fill your enrollment application.</p>
+          </div>
+          <div class="catalog-controls">
+            <input type="search" id="programSearch" class="input" placeholder="Search majors (e.g., Computer, Data, Design)..." aria-label="Search degree programs" />
+            <div class="filter-pills" role="group" aria-label="Filter by degree level">
+              <button type="button" class="pill is-active" data-level="All">All</button>
+              <button type="button" class="pill" data-level="Undergraduate">Undergraduate</button>
+              <button type="button" class="pill" data-level="Graduate">Graduate</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="programsGrid" class="programs-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 3: APPLY NOW ==================== -->
+    <section id="view-apply" class="view">
+      <div class="container section">
+        <div class="apply-header">
+          <div>
+            <span class="eyebrow">Online Enrollment Form</span>
+            <h2>Student Enrollment Application</h2>
+            <p class="section-sub">Complete all four sections below. Your progress is automatically saved as a draft.</p>
+          </div>
+          <div class="apply-tools">
+            <span id="draftSavedLabel" class="draft-status">Draft ready</span>
+            <button type="button" id="fillSampleBtn" class="btn btn-secondary btn-sm">Fill Sample Applicant</button>
+            <button type="button" id="resetFormBtn" class="btn btn-ghost btn-sm">Reset Form</button>
+          </div>
+        </div>
+
+        <!-- Stepper -->
+        <div id="wizardStepper" class="stepper" role="tablist" aria-label="Application steps">
+          <button type="button" class="stepper-item is-active" data-step="1">
+            <span class="stepper-circle">1</span>
+            <span class="stepper-label">Personal Info</span>
+          </button>
+          <button type="button" class="stepper-item" data-step="2">
+            <span class="stepper-circle">2</span>
+            <span class="stepper-label">Academic History</span>
+          </button>
+          <button type="button" class="stepper-item" data-step="3">
+            <span class="stepper-circle">3</span>
+            <span class="stepper-label">Program &amp; Aid</span>
+          </button>
+          <button type="button" class="stepper-item" data-step="4">
+            <span class="stepper-circle">4</span>
+            <span class="stepper-label">Documents &amp; Review</span>
+          </button>
+        </div>
+
+        <!-- Multi-Step Form -->
+        <form id="enrollmentForm" class="card form-card" novalidate>
+          <div id="formErrorBanner" class="alert alert-error hidden" role="alert"></div>
+
+          <!-- STEP 1: PERSONAL -->
+          <div class="form-step is-active" data-step="1">
+            <div class="step-heading">
+              <h3>1. Personal &amp; Contact Information</h3>
+              <p>Enter your legal name exactly as it appears on official academic records.</p>
+            </div>
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="firstName">First Name <span class="req">*</span></label>
+                <input type="text" id="firstName" name="firstName" class="input" required placeholder="e.g., Jordan" />
+                <small class="field-error"></small>
+              </div>
+              <div class="field">
+                <label for="lastName">Last Name <span class="req">*</span></label>
+                <input type="text" id="lastName" name="lastName" class="input" required placeholder="e.g., Rivera" />
+                <small class="field-error"></small>
+              </div>
+              <div class="field">
+                <label for="preferredName">Preferred Name</label>
+                <input type="text" id="preferredName" name="preferredName" class="input" placeholder="Optional" />
+              </div>
+              <div class="field">
+                <label for="dob">Date of Birth <span class="req">*</span></label>
+                <input type="date" id="dob" name="dob" class="input" required max="2012-12-31" />
+                <small class="field-error"></small>
+              </div>
+              <div class="field">
+                <label for="email">Email Address <span class="req">*</span></label>
+                <input type="email" id="email" name="email" class="input" required placeholder="you@example.edu" />
+                <small class="field-error"></small>
+              </div>
+              <div class="field">
+                <label for="phone">Phone Number <span class="req">*</span></label>
+                <input type="tel" id="phone" name="phone" class="input" required placeholder="+1 (555) 014-8820" />
+                <small class="field-error"></small>
+              </div>
+              <div class="field">
+                <label for="residency">Citizenship / Residency <span class="req">*</span></label>
+                <select id="residency" name="residency" class="input" required>
+                  <option value="">Select residency status...</option>
+                  <option value="Domestic">Domestic (Citizen / Permanent Resident)</option>
+                  <option value="International">International (Student Visa Required)</option>
+                </select>
+                <small class="field-error"></small>
+              </div>
+              <div class="field field-span-2">
+                <label for="address">Permanent Mailing Address <span class="req">*</span></label>
+                <input type="text" id="address" name="address" class="input" required placeholder="Street address, City, State/Province, Postal Code" />
+                <small class="field-error"></small>
+              </div>
+              <div class="field">
+                <label for="emergencyName">Emergency Contact Name <span class="req">*</span></label>
+                <input type="text" id="emergencyName" name="emergencyName" class="input" required placeholder="Parent, guardian, or spouse" />
+                <small class="field-error"></small>
+              </div>
+              <div class="field">
+                <label for="emergencyPhone">Emergency Contact Phone <span class="req">*</span></label>
+                <input type="tel" id="emergencyPhone" name="emergencyPhone" class="input" required placeholder="+1 (555) 014-8800" />
+                <small class="field-error"></small>
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 2: ACADEMIC -->
+          <div class="form-step" data-step="2">
+            <div class="step-heading">
+              <h3>2. Academic Background</h3>
+              <p>Provide details of your most recent secondary school or university attended.</p>
+            </div>
+
+            <div class="form-grid">
+              <div class="field field-span-2">
+                <label for="previousSchool">Most Recent High School / University <span class="req">*</span></label>
+                <input type="text" id="previousSchool" name="previousSchool" class="input" required placeholder="e.g., Oakridge High School" />
+                <small class="field-error"></small>
+              </div>
+              <div class="field">
+                <label for="graduationYear">Graduation / Expected Year <span class="req">*</span></label>
+                <input type="number" id="graduationYear" name="graduationYear" class="input" required min="1980" max="2030" placeholder="2026" />
+                <small class="field-error"></small>
+              </div>
+              <div class="field">
+                <label for="gpaScale">Grading Scale <span class="req">*</span></label>
+                <select id="gpaScale" name="gpaScale" class="input" required>
+                  <option value="4.0">4.0 GPA Scale</option>
+                  <option value="10.0">10.0 CGPA Scale</option>
+                  <option value="100">100% Percentage Scale</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="gpaValue">Cumulative GPA / Score <span class="req">*</span></label>
+                <input type="number" step="0.01" id="gpaValue" name="gpaValue" class="input" required placeholder="e.g., 3.85" />
+                <small class="field-error"></small>
+              </div>
+              <div class="field">
+                <label for="testType">Standardized Test (Optional)</label>
+                <select id="testType" name="testType" class="input">
+                  <option value="Test-Optional">Test-Optional (Not Submitting)</option>
+                  <option value="SAT">SAT</option>
+                  <option value="ACT">ACT</option>
+                  <option value="GRE">GRE</option>
+                  <option value="GMAT">GMAT</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="testScore">Test Score (If Applicable)</label>
+                <input type="text" id="testScore" name="testScore" class="input" placeholder="e.g., 1450 or 32" />
+                <small class="field-error"></small>
+              </div>
+              <div class="field field-span-3">
+                <label for="honors">Academic Honors, Awards &amp; Extracurriculars</label>
+                <textarea id="honors" name="honors" class="input textarea" rows="3" placeholder="List notable achievements, clubs, leadership roles, or research projects..."></textarea>
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 3: PROGRAM & AID -->
+          <div class="form-step" data-step="3">
+            <div class="step-heading">
+              <h3>3. Program Selection &amp; Enrollment Preferences</h3>
+              <p>Choose your intended intake term, degree program, study format, and housing preferences.</p>
+            </div>
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="term">Intended Entry Term <span class="req">*</span></label>
+                <select id="term" name="term" class="input" required>
+                  <option value="Fall 2027">Fall 2027 (September)</option>
+                  <option value="Spring 2027">Spring 2027 (January)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="degreeLevel">Degree Level <span class="req">*</span></label>
+                <select id="degreeLevel" name="degreeLevel" class="input" required>
+                  <option value="Undergraduate">Undergraduate</option>
+                  <option value="Graduate">Graduate</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="studyMode">Study Mode <span class="req">*</span></label>
+                <select id="studyMode" name="studyMode" class="input" required>
+                  <option value="Full-time On-Campus">Full-time On-Campus</option>
+                  <option value="Hybrid">Hybrid (On-Campus &amp; Online)</option>
+                  <option value="Part-time Evening">Part-time Evening</option>
+                </select>
+              </div>
+
+              <div class="field field-span-2">
+                <label for="programId">Primary Degree Program <span class="req">*</span></label>
+                <select id="programId" name="programId" class="input" required></select>
+                <small class="field-error"></small>
+              </div>
+              <div class="field">
+                <label for="minor">Optional Minor / Concentration</label>
+                <input type="text" id="minor" name="minor" class="input" placeholder="e.g., Applied Mathematics or None" />
+              </div>
+
+              <div class="field">
+                <label for="housing">Housing &amp; Dining Preference <span class="req">*</span></label>
+                <select id="housing" name="housing" class="input" required>
+                  <option value="On-Campus Residence Hall">On-Campus Residence Hall + Meal Plan</option>
+                  <option value="Graduate Campus Apartments">Graduate Campus Apartments</option>
+                  <option value="Off-Campus / Commuter">Off-Campus / Commuter</option>
+                </select>
+              </div>
+              <div class="field field-span-2 checkbox-box">
+                <label class="checkbox-label">
+                  <input type="checkbox" id="financialAid" name="financialAid" />
+                  <span>
+                    <strong>Apply for Merit Scholarships &amp; Need-Based Financial Aid</strong>
+                    <small>Automatically considers your application for Alderbrook Tuition Grants (up to 60% coverage).</small>
+                  </span>
+                </label>
+              </div>
+
+              <div class="field field-span-3">
+                <div class="label-row">
+                  <label for="statement">Statement of Purpose <span class="req">*</span></label>
+                  <span id="statementCount" class="char-counter">0 / 50 min characters</span>
+                </div>
+                <textarea id="statement" name="statement" class="input textarea" rows="4" required placeholder="Describe your academic interests, career goals, and why Alderbrook University is the right fit for you..."></textarea>
+                <small class="field-error"></small>
+              </div>
+            </div>
+          </div>
+
+          <!-- STEP 4: DOCUMENTS & REVIEW -->
+          <div class="form-step" data-step="4">
+            <div class="step-heading">
+              <h3>4. Supporting Documents &amp; Final Review</h3>
+              <p>Attach your supporting document files (PDF, JPG, or PNG) and verify your application summary before signing.</p>
+            </div>
+
+            <div class="docs-grid">
+              <div class="upload-box">
+                <label for="transcriptFile" class="upload-label">
+                  <strong>Official Academic Transcript <span class="req">*</span></strong>
+                  <span>PDF, JPG, or PNG (max 10 MB)</span>
+                </label>
+                <input type="file" id="transcriptFile" accept=".pdf,.jpg,.jpeg,.png" class="file-input" />
+                <div id="transcriptStatus" class="file-chip">No file selected</div>
+                <small class="field-error" id="transcriptError"></small>
+              </div>
+
+              <div class="upload-box">
+                <label for="idFile" class="upload-label">
+                  <strong>Government-Issued Photo ID <span class="req">*</span></strong>
+                  <span>Passport, Driver's License, or National ID</span>
+                </label>
+                <input type="file" id="idFile" accept=".pdf,.jpg,.jpeg,.png" class="file-input" />
+                <div id="idStatus" class="file-chip">No file selected</div>
+                <small class="field-error" id="idError"></small>
+              </div>
+
+              <div class="upload-box">
+                <label for="recFile" class="upload-label">
+                  <strong>Recommendation Letter (Optional)</strong>
+                  <span>Counselor, teacher, or employer letter</span>
+                </label>
+                <input type="file" id="recFile" accept=".pdf,.jpg,.jpeg,.png" class="file-input" />
+                <div id="recStatus" class="file-chip">Optional — not attached</div>
+              </div>
+            </div>
+
+            <!-- Live Review Summary -->
+            <div class="review-panel">
+              <div class="review-panel__head">
+                <h4>Application Summary</h4>
+                <span>Double-check your information before submitting</span>
+              </div>
+              <div id="reviewSummary" class="review-grid"></div>
+            </div>
+
+            <!-- Declaration & Signature -->
+            <div class="declaration-box">
+              <label class="checkbox-label">
+                <input type="checkbox" id="agreeDeclaration" required />
+                <span>
+                  <strong>Certification &amp; Academic Integrity Pledge <span class="req">*</span></strong>
+                  <small>I certify that all information and documents submitted in this enrollment application are accurate and authentic. I understand that submitting false information may result in denial or revocation of admission.</small>
+                </span>
+              </label>
+              <small class="field-error" id="declarationError"></small>
+
+              <div class="signature-row">
+                <div class="field">
+                  <label for="signature">Digital Signature (Type Full Legal Name) <span class="req">*</span></label>
+                  <input type="text" id="signature" name="signature" class="input signature-input" required placeholder="Type your full name as signature" />
+                  <small class="field-error"></small>
+                </div>
+                <div class="field">
+                  <label>Submission Date</label>
+                  <input type="text" id="signatureDate" class="input" readonly />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Form Footer Navigation -->
+          <div class="form-actions">
+            <button type="button" id="prevStepBtn" class="btn btn-secondary hidden">&larr; Previous Step</button>
+            <div class="form-actions__right">
+              <button type="button" id="nextStepBtn" class="btn btn-primary">Continue &rarr;</button>
+              <button type="submit" id="submitAppBtn" class="btn btn-accent hidden">Submit Enrollment Application</button>
+            </div>
+          </div>
+        </form>
+
+        <!-- Confirmation Receipt (Hidden until submission) -->
+        <div id="receiptCard" class="card receipt-card hidden" aria-live="polite">
+          <div class="receipt-banner">
+            <div>
+              <span class="badge badge-success">Application Received</span>
+              <h3>Enrollment Application Submitted Successfully</h3>
+              <p>Keep your reference ID below to track admissions updates or confirm your enrollment seat.</p>
+            </div>
+            <div class="receipt-ref-box">
+              <small>Reference ID</small>
+              <strong id="receiptRefId">AU-2027-0000</strong>
+            </div>
+          </div>
+
+          <div id="receiptBody" class="receipt-body"></div>
+
+          <div class="receipt-actions no-print">
+            <button type="button" id="printReceiptBtn" class="btn btn-secondary">Print / Save PDF Receipt</button>
+            <button type="button" id="downloadJsonBtn" class="btn btn-secondary">Download JSON Copy</button>
+            <button type="button" id="trackNewAppBtn" class="btn btn-primary">Track Application Status &rarr;</button>
+            <button type="button" id="startAnotherBtn" class="btn btn-ghost">Submit Another Application</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 4: STATUS TRACKER ==================== -->
+    <section id="view-status" class="view">
+      <div class="container section">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Applicant Self-Service</span>
+            <h2>Check Enrollment Status</h2>
+            <p class="section-sub">Enter your Reference ID and Email address to view live admissions progress.</p>
+          </div>
+        </div>
+
+        <div class="tracker-layout">
+          <form id="statusLookupForm" class="card lookup-card">
+            <div class="field">
+              <label for="lookupId">Application Reference ID <span class="req">*</span></label>
+              <input type="text" id="lookupId" class="input" required placeholder="e.g., AU-2027-1042" />
+            </div>
+            <div class="field">
+              <label for="lookupEmail">Applicant Email <span class="req">*</span></label>
+              <input type="email" id="lookupEmail" class="input" required placeholder="e.g., maya.lin@example.edu" />
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Look Up Application</button>
+
+            <div class="sample-lookups">
+              <small>Try pre-seeded demo applicants:</small>
+              <div class="sample-chips">
+                <button type="button" class="sample-chip" data-id="AU-2027-1042" data-email="maya.lin@example.edu">AU-2027-1042 (Admitted)</button>
+                <button type="button" class="sample-chip" data-id="AU-2027-1089" data-email="m.alvarez@example.org">AU-2027-1089 (Under Review)</button>
+                <button type="button" class="sample-chip" data-id="AU-2027-1105" data-email="priya.nair@example.com">AU-2027-1105 (Enrolled)</button>
+              </div>
+            </div>
+          </form>
+
+          <div id="statusResultArea" class="card status-result-card">
+            <div class="empty-state">
+              <h3>No Application Selected</h3>
+              <p>Enter your Reference ID and Email on the left, or click one of the sample applicants to preview the live status timeline and seat confirmation flow.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 5: ADMISSIONS OFFICE (REVIEWER) ==================== -->
+    <section id="view-reviewer" class="view">
+      <div class="container section">
+        <div class="section-header section-header--split">
+          <div>
+            <span class="eyebrow">Admissions Office Staff Portal (Demo)</span>
+            <h2>Enrollment Queue &amp; Decision Workbench</h2>
+            <p class="section-sub">Review incoming enrollment applications, update admissions decisions, and export records.</p>
+          </div>
+          <div class="reviewer-top-actions">
+            <button type="button" id="exportCsvBtn" class="btn btn-secondary btn-sm">Export CSV</button>
+          </div>
+        </div>
+
+        <div id="reviewerStats" class="stats-row"></div>
+
+        <div class="card table-card">
+          <div class="table-toolbar">
+            <input type="search" id="reviewerSearch" class="input" placeholder="Search by Reference ID, applicant name, email, or major..." />
+            <select id="reviewerStatusFilter" class="input select-compact">
+              <option value="All">All Statuses</option>
+              <option value="Submitted">Submitted</option>
+              <option value="Under Review">Under Review</option>
+              <option value="Admitted">Admitted</option>
+              <option value="Waitlisted">Waitlisted</option>
+              <option value="Enrolled">Enrolled</option>
+              <option value="Declined">Declined</option>
+            </select>
+          </div>
+
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Ref ID</th>
+                  <th>Applicant</th>
+                  <th>Program</th>
+                  <th>Term</th>
+                  <th>GPA</th>
+                  <th>Submitted</th>
+                  <th>Status</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="reviewerTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Applicant Inspection Modal -->
+  <div id="reviewModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close-modal="true"></div>
+    <div class="modal-dialog card">
+      <div class="modal-header">
+        <div>
+          <small id="modalRefId" class="eyebrow">AU-2027-XXXX</small>
+          <h3 id="modalTitle">Applicant Review</h3>
+        </div>
+        <button type="button" class="icon-btn" data-close-modal="true" aria-label="Close modal">&times;</button>
+      </div>
+      <div id="modalContent" class="modal-body"></div>
+      <form id="decisionForm" class="modal-footer-form">
+        <div class="decision-inputs">
+          <div class="field">
+            <label for="decisionStatus">Admissions Decision</label>
+            <select id="decisionStatus" class="input">
+              <option value="Submitted">Submitted</option>
+              <option value="Under Review">Under Review</option>
+              <option value="Admitted">Admitted</option>
+              <option value="Waitlisted">Waitlisted</option>
+              <option value="Enrolled">Enrolled</option>
+              <option value="Declined">Declined</option>
+            </select>
+          </div>
+          <div class="field field-grow">
+            <label for="decisionNotes">Admissions Committee Notes (Visible to Applicant)</label>
+            <input type="text" id="decisionNotes" class="input" placeholder="e.g., Merit scholarship tier A approved..." />
+          </div>
+        </div>
+        <div class="modal-buttons">
+          <button type="button" class="btn btn-secondary" data-close-modal="true">Close</button>
+          <button type="submit" class="btn btn-primary">Save Decision</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer no-print">
+    <div class="container footer-inner">
+      <div>
+        <strong>Alderbrook University · Office of Admissions</strong>
+        <p>100 College Green, Alderbrook, OR · Model Enrollment Portal</p>
+      </div>
+      <div class="footer-links">
+        <button type="button" class="text-link" data-goto="programs">Programs</button>
+        <button type="button" class="text-link" data-goto="apply">Apply Now</button>
+        <button type="button" class="text-link" data-goto="status">Track Status</button>
+        <button type="button" class="text-link" data-goto="reviewer">Admissions Office</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
