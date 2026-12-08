@@ -1,0 +1,134 @@
+[
+  {
+    "id": "AU-2027-1042",
+    "submittedAt": "2026-12-01T14:22:00.000Z",
+    "status": "Admitted",
+    "reviewerNotes": "Strong STEM coursework and robotics leadership. Merit scholarship tier B recommended.",
+    "personal": {
+      "firstName": "Maya",
+      "lastName": "Lin",
+      "preferredName": "Maya",
+      "dob": "2008-05-14",
+      "email": "maya.lin@example.edu",
+      "phone": "+1 (555) 234-8910",
+      "residency": "Domestic",
+      "address": "412 Cedar Ridge Ave, Portland, OR 97205",
+      "emergencyName": "David Lin",
+      "emergencyPhone": "+1 (555) 234-8900"
+    },
+    "academic": {
+      "previousSchool": "Lincoln High School",
+      "graduationYear": "2026",
+      "gpaValue": "3.92",
+      "gpaScale": "4.0",
+      "testType": "SAT",
+      "testScore": "1490",
+      "honors": "National Merit Commended Scholar, First Robotics Team Lead"
+    },
+    "program": {
+      "term": "Fall 2027",
+      "degreeLevel": "Undergraduate",
+      "programId": "cs-bs",
+      "programName": "B.S. in Computer Science",
+      "studyMode": "Full-time On-Campus",
+      "minor": "Applied Mathematics",
+      "financialAid": true,
+      "housing": "On-Campus Residence Hall",
+      "statement": "I want to explore distributed systems and ethical machine learning at Alderbrook's Systems Lab while mentoring incoming first-year students."
+    },
+    "documents": [
+      { "label": "Official High School Transcript", "fileName": "maya_lin_transcript.pdf", "sizeKb": 420 },
+      { "label": "Government-Issued Photo ID", "fileName": "state_id_scan.pdf", "sizeKb": 215 }
+    ],
+    "signature": "Maya Lin",
+    "seatConfirmed": false
+  },
+  {
+    "id": "AU-2027-1089",
+    "submittedAt": "2026-12-04T09:15:00.000Z",
+    "status": "Under Review",
+    "reviewerNotes": "Awaiting faculty committee review for portfolio evaluation.",
+    "personal": {
+      "firstName": "Mateo",
+      "lastName": "Alvarez",
+      "preferredName": "",
+      "dob": "2007-11-02",
+      "email": "m.alvarez@example.org",
+      "phone": "+1 (555) 891-3342",
+      "residency": "International",
+      "address": "780 Harbor View Blvd, San Diego, CA 92101",
+      "emergencyName": "Elena Alvarez",
+      "emergencyPhone": "+1 (555) 891-3300"
+    },
+    "academic": {
+      "previousSchool": "Pacific Preparatory Academy",
+      "graduationYear": "2026",
+      "gpaValue": "9.4",
+      "gpaScale": "10.0",
+      "testType": "ACT",
+      "testScore": "32",
+      "honors": "Regional Architecture Design Finalist"
+    },
+    "program": {
+      "term": "Fall 2027",
+      "degreeLevel": "Undergraduate",
+      "programId": "arch-barch",
+      "programName": "B.Arch. in Sustainable Architecture",
+      "studyMode": "Full-time On-Campus",
+      "minor": "Urban Studies",
+      "financialAid": false,
+      "housing": "Off-Campus / Commuter",
+      "statement": "My goal is to design low-carbon civic housing that adapts to coastal climate resilience."
+    },
+    "documents": [
+      { "label": "Official High School Transcript", "fileName": "alvarez_academic_record.pdf", "sizeKb": 510 },
+      { "label": "Government-Issued Photo ID", "fileName": "passport_bio_page.pdf", "sizeKb": 310 }
+    ],
+    "signature": "Mateo Alvarez",
+    "seatConfirmed": false
+  },
+  {
+    "id": "AU-2027-1105",
+    "submittedAt": "2026-12-06T18:40:00.000Z",
+    "status": "Enrolled",
+    "reviewerNotes": "Deposit received and orientation packet scheduled.",
+    "personal": {
+      "firstName": "Priya",
+      "lastName": "Nair",
+      "preferredName": "Priya",
+      "dob": "2003-08-21",
+      "email": "priya.nair@example.com",
+      "phone": "+1 (555) 602-7741",
+      "residency": "Domestic",
+      "address": "195 Oakwood Terrace, Austin, TX 78704",
+      "emergencyName": "Ramesh Nair",
+      "emergencyPhone": "+1 (555) 602-7700"
+    },
+    "academic": {
+      "previousSchool": "University of Texas at Dallas",
+      "graduationYear": "2025",
+      "gpaValue": "3.85",
+      "gpaScale": "4.0",
+      "testType": "GRE",
+      "testScore": "324",
+      "honors": "Summa Cum Laude Nominee, Data Analytics Capstone Award"
+    },
+    "program": {
+      "term": "Spring 2027",
+      "degreeLevel": "Graduate",
+      "programId": "ds-ms",
+      "programName": "M.S. in Data Science & AI",
+      "studyMode": "Hybrid",
+      "minor": "None",
+      "financialAid": true,
+      "housing": "Off-Campus / Commuter",
+      "statement": "After two years in healthcare analytics, I aim to specialize in interpretable clinical forecasting models."
+    },
+    "documents": [
+      { "label": "Official High School / College Transcript", "fileName": "priya_nair_ug_transcript.pdf", "sizeKb": 640 },
+      { "label": "Government-Issued Photo ID", "fileName": "tx_driver_license.pdf", "sizeKb": 195 }
+    ],
+    "signature": "Priya Nair",
+    "seatConfirmed": true
+  }
+]
